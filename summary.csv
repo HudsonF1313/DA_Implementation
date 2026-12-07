@@ -1,4 +1,4 @@
 component,model,settings,training_mae,validation_mae,final
-linear,,,,,
-tree,,,,,
-neural,,,,,
+linear,Ridge regression,Standardized inputs; alpha=1000; direct prediction; final predictor uses 25% ridge and 75% smoothed average,13.627274,14.830806,yes
+tree,Histogram gradient boosting,Baseline 2 correction; depth=2; iterations=100; learning_rate=0.05; min_samples_leaf=50; l2_regularization=10; full correction,13.527296,15.143399,no
+neural,Feedforward neural network,"Baseline 2 correction; hidden_layers=(32,); ReLU; Adam; alpha=0.1; learning_rate=0.001; batch_size=256; max_iter=150; standardized inputs and target; full correction",12.235308,17.462164,no
